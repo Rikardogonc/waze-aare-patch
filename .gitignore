@@ -1,0 +1,10 @@
+# build output and inputs (never commit the Waze APKs or a keystore)
+work/
+out/
+*.apk
+*.dex
+*.idsig
+*.keystore
+*.jks
+*.log
+__pycache__/
